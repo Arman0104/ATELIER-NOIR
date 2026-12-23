@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — ATELIER NOIR</title>
+  <meta name="description" content="Explore the curated architectural and interior design concept portfolio of ATELIER NOIR, spanning private residences, contemporary villas, interiors, and commercial pavilions.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Global Header (solid over ivory page top) -->
+  <header class="site-header header--solid-init" role="banner">
+    <div class="atelier-container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-wordmark" aria-label="ATELIER NOIR Home">
+          ATELIER NOIR
+          <span>Architecture &amp; Interiors</span>
+        </a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-primary">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="contact.html" class="header-cta">Start a Project</a>
+        <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <nav aria-label="Mobile navigation links">
+      <ul class="mobile-menu-list">
+        <li><a href="index.html"><span class="menu-index">01</span>Home</a></li>
+        <li><a href="about.html"><span class="menu-index">02</span>About</a></li>
+        <li><a href="projects.html"><span class="menu-index">03</span>Projects</a></li>
+        <li><a href="services.html"><span class="menu-index">04</span>Services</a></li>
+        <li><a href="contact.html"><span class="menu-index">05</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <a href="contact.html" class="btn-atelier btn-atelier-light w-100">Start a Project <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+      <p class="mb-0">Architecture Beyond Convention.<br>Concept Studio · Zurich &amp; Milan (Demonstration)</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Portfolio Intro Header -->
+    <section class="bg-ivory" style="padding-top: calc(var(--header-height) + clamp(3.5rem, 6vw, 6rem)); padding-bottom: clamp(2.5rem, 4vw, 3.5rem);">
+      <div class="atelier-container">
+        <div class="row align-items-end g-4 mb-5">
+          <div class="col-12 col-lg-8 hero-stagger hero-stagger-1">
+            <p class="eyebrow mb-4">Selected Portfolio</p>
+            <h1 class="display-page">
+              Architectural Studies &amp;<br>
+              <span class="serif-italic">Spatial Narratives.</span>
+            </h1>
+          </div>
+          <div class="col-12 col-lg-4 hero-stagger hero-stagger-2">
+            <p class="body-copy mb-0">
+              Six fictional architectural concepts exploring stillness, natural stone, blackened steel, and daylight across Europe.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar hero-stagger hero-stagger-3" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="residential" aria-pressed="false">Residential</button>
+          <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false">Commercial</button>
+          <button type="button" class="filter-btn" data-filter="interior" aria-pressed="false">Interior Design</button>
+          <span class="filter-count" id="projectCount" aria-live="polite">Showing 6 Studies</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Portfolio Grid -->
+    <section class="bg-ivory pb-5" style="padding-bottom: var(--section-py-lg) !important;">
+      <div class="atelier-container">
+        <div class="row g-4 g-lg-5" id="projectsGrid">
+          <!-- 01. The Obsidian Residence — Wide -->
+          <div class="col-12 col-lg-7 project-grid-item reveal" data-categories="residential">
+            <a href="project-detail.html?project=the-obsidian-residence" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-16-10">
+                <img src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1600&q=85" alt="The Obsidian Residence exterior showing matte black volume and warm timber cladding" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">01</span>
+                  <h2 class="project-card-title">The Obsidian Residence</h2>
+                  <span class="project-card-sub">Residential · Zurich, Switzerland</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2026</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 02. Casa Aurelia — Vertical Offset -->
+          <div class="col-12 col-lg-5 project-grid-item editorial-offset-top reveal reveal-delay-1" data-categories="residential">
+            <a href="project-detail.html?project=casa-aurelia" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-4-5">
+                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=85" alt="Casa Aurelia contemporary white villa with cedar overhangs and infinity pool" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">02</span>
+                  <h2 class="project-card-title">Casa Aurelia</h2>
+                  <span class="project-card-sub">Villa · Mallorca, Spain</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2025</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 03. The Form House — Wide -->
+          <div class="col-12 col-lg-6 project-grid-item reveal" data-categories="residential,interior">
+            <a href="project-detail.html?project=the-form-house" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-3-2">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1600&q=85" alt="The Form House geometric timber and blackened steel facade" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">03</span>
+                  <h2 class="project-card-title">The Form House</h2>
+                  <span class="project-card-sub">Architecture · Copenhagen, Denmark</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2025</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 04. Atelier 27 — Vertical -->
+          <div class="col-12 col-lg-6 project-grid-item editorial-offset-top-sm reveal reveal-delay-1" data-categories="interior,commercial">
+            <a href="project-detail.html?project=atelier-27" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-4-3">
+                <img src="https://images.pexels.com/photos/6615806/pexels-photo-6615806.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Atelier 27 sculptural plaster alcove, fireplace, and armchair interior" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">04</span>
+                  <h2 class="project-card-title">Atelier 27</h2>
+                  <span class="project-card-sub">Interior Design · Milan, Italy</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2026</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 05. The Stone Retreat — Portrait Left -->
+          <div class="col-12 col-lg-5 project-grid-item reveal" data-categories="residential,interior">
+            <a href="project-detail.html?project=the-stone-retreat" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-4-5">
+                <img src="https://images.pexels.com/photos/29693417/pexels-photo-29693417.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="The Stone Retreat glowing stone residence beside tranquil twilight pool" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">05</span>
+                  <h2 class="project-card-title">The Stone Retreat</h2>
+                  <span class="project-card-sub">Residential · Lake Como, Italy</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2024</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- 06. Horizon House — Wide Right Offset -->
+          <div class="col-12 col-lg-7 project-grid-item editorial-offset-top reveal reveal-delay-1" data-categories="commercial">
+            <a href="project-detail.html?project=horizon-house" class="project-card img-zoom-hover">
+              <div class="img-frame img-frame--ratio-16-10">
+                <img src="https://images.pexels.com/photos/11861957/pexels-photo-11861957.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Horizon House contemporary sweeping glass and steel commercial architecture" loading="lazy">
+              </div>
+              <div class="project-card-meta">
+                <div>
+                  <span class="project-card-index">06</span>
+                  <h2 class="project-card-title">Horizon House</h2>
+                  <span class="project-card-sub">Contemporary Architecture · Geneva, Switzerland</span>
+                </div>
+                <div class="project-card-right">
+                  <span class="project-card-year">2026</span>
+                  <span class="project-card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Closing Invitation -->
+    <section class="bg-stone section-pad hairline-top">
+      <div class="atelier-container">
+        <div class="row align-items-center justify-content-between g-4 reveal">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow mb-3">Private Inquiries</p>
+            <h2 class="heading-xl mb-0">Envisioning a Residence or <span class="serif-italic">Cultural Space?</span></h2>
+          </div>
+          <div class="col-12 col-lg-4 d-lg-flex justify-content-lg-end">
+            <a href="contact.html" class="btn-atelier btn-atelier-primary">Start a Project <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="atelier-container">
+      <div class="row g-5">
+        <div class="col-12 col-lg-4">
+          <a href="index.html" class="footer-wordmark">ATELIER NOIR</a>
+          <p class="body-copy body-copy--light mb-4" style="max-width: 340px;">
+            We shape spaces that inspire, endure, and define the way we experience the world.
+          </p>
+          <p class="meta-label mb-0" style="color: var(--accent);">Architecture Beyond Convention.</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h2 class="footer-heading">Studios (Concept Demo)</h2>
+          <ul class="footer-links">
+            <li><span>Talstrasse 42, 8001 Zurich</span></li>
+            <li><span>Via Brera 19, 20121 Milan</span></li>
+            <li><a href="mailto:studio@ateliernoir.example">studio@ateliernoir.example</a></li>
+            <li><a href="tel:+41440000000">+41 44 000 00 00</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4 col-lg-2">
+          <h2 class="footer-heading">Follow</h2>
+          <ul class="footer-links">
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span class="js-current-year">2026</span> ATELIER NOIR. Fictional concept studio showcase.</span>
+        <span>All projects, addresses &amp; contacts are demonstration content.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
